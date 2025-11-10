@@ -44,7 +44,7 @@ The animation resets when the cursor leaves the image.
 
 Clone this repository and install dependencies:
 
-git clone https://github.com/yourusername/vish-image-gallery.git
+git clone https://github.com/visH424/vish-image-gallery.git
 cd vish-image-gallery
 npm install
 npm run dev
